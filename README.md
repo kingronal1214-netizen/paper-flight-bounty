@@ -1,3 +1,3 @@
 # Paper Flight Bounty
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-purple)](https://make.fun/bounty/best-flight-game-20261220-1200)
+[![make.fun · best-flight-game-20261220-1200](https://make.fun/badge/best-flight-game-20261220-1200.svg)](https://make.fun/bounty/best-flight-game-20261220-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200) [![rank](https://make.fun/badge/best-flight-game-20261220-1200/kingronal1214-netizen/paper-flight-bounty/rank.svg)](https://make.fun/bounty/best-flight-game-20261220-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200) [![reward](https://make.fun/badge/best-flight-game-20261220-1200/kingronal1214-netizen/paper-flight-bounty/reward.svg)](https://make.fun/bounty/best-flight-game-20261220-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
 Flight game for make.fun bounty.
